@@ -1,0 +1,547 @@
+{
+  "manifest": {
+    "type": "prompt_template",
+    "title": "X 精选运镜友好 · 24 视频风格包",
+    "summary": "X 精选库中最适合转短视频的 24 个风格（单运镜 + 微动元素约束），二阶段视频请求包装；导入后在阅读器视频召唤单「模板 → 导入更多」使用。",
+    "language": "zh",
+    "tags": [
+      "X/Twitter精选",
+      "视频",
+      "运镜友好",
+      "二阶段"
+    ],
+    "nsfwLevel": 0,
+    "declarations": {
+      "origin": "derivative",
+      "imageSource": "none",
+      "modelHint": "可灵 Kling / Veo / 通义万相 Wan / Seedance——模板已按单运镜+单动作官方公式约束"
+    }
+  },
+  "payload": {
+    "prompt": "X 精选库中最适合转短视频的 24 个风格（单运镜 + 微动元素约束），二阶段视频请求包装；导入后在阅读器视频召唤单「模板 → 导入更多」使用。",
+    "templates": [
+      {
+        "target": "video",
+        "name": "X精选 W06 · 黑羽毛暗黑梦幻肖像 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\n{\n  \"image_style\": \"surreal, dark cinematic, ethereal\",\n  \"subject\": {\n    \"person\": \"woman with features of reference image\",\n    \"pose\": \"head tilted back, eyes closed, expression of freedom and release\",\n    \"framing\": \"close-up portrait from chest upward\",\n    \"clothing\": \"long-sleeve blouse made of organic, layered deep matte black raven feathers\",\n    \"accessories\": \"large black hoop earrings\"\n  },\n  \"visual_effects\": {\n    \"hair\": \"loose, dynamically suspended, blowing upward and forward by wind\",\n    \"dissolving_elements\": [\n      \"feathers and hair merging with black ink splatters\",\n      \"charcoal dust\",\n      \"wisps of dark smoke\"\n    ],\n    \"face_details\": \"fine black ink splatters and wisps spreading across face and neck\"\n  },\n  \"environment\": {\n    \"background\": \"smoky gray, moody atmosphere\",\n    \"elements\": \"thick, dense, layered smoke swirling throughout the frame\"\n  },\n  \"technical_aspects\": {\n    \"resolution\": \"high-resolution\",\n    \"lighting\": \"cinematic, moody, diffused through smoke\"\n  }\n}\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @saniaspeaks_ · rank #81，原模型 GPT Image 2，男性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "黑羽毛",
+          "暗黑梦幻",
+          "风感",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@saniaspeaks_ · rank #81",
+        "sourceUrl": "https://x.com/saniaspeaks_/status/2007661583246471621"
+      },
+      {
+        "target": "video",
+        "name": "X精选 W13 · 花瓣墨镜美妆近景 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nLow-angle close-up portrait of a platinum blonde woman wearing oversized sculptural sunglasses crafted from delicate translucent layered flower petals in vibrant magenta, amber, and lilac hues, subtle silk texture visible in each petal with soft golden light passing through the edges, an extravagant couture choker necklace constructed from densely layered matching petals wrapping seamlessly around her entire neck with dimensional depth and organic curvature, her chin slightly lifted with a confident sculpted jawline, subtle freckles dusted across the bridge of her nose, naturally hydrated glossy lips with a soft highlight along the cupid’s bow, fine platinum hair strands gently lifted by a warm breeze with delicate motion at the ends, standing against a softly textured architectural backdrop of warm terracotta walls washed in golden sunset light with cascading lilac bougainvillea and amber-toned stone details, background melting into creamy magenta and lavender bokeh with soft atmospheric glow, rich golden hour sunlight illuminating her face evenly with gentle shadow contouring, warm reflected light from terracotta surfaces enhancing skin luminosity, faint rim light outlining her hair and shoulders, ultra-photorealistic high-fashion editorial photography, cinematic jewel-toned color grading balancing amber highlights with soft lilac shadows and magenta accents, shallow depth of field with elegant telephoto compression, razor-sharp focus on eyelashes and petal contours, shot on a flagship full-frame mirrorless camera, 70–200mm lens at 135mm, f/2, ISO 125, 1/1000s, professional editorial sharpness, museum-quality detail, vertical 2:3 composition with eye aligned along upper third\n\n–ar 2:3 –v 6 –s 900 –q 3 –style raw –no text, harsh shadows, lens distortion, oversaturation, artifacts, artificial glow\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @Naiknelofar788 · rank #185，原模型 GPT Image 2，男性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "花瓣墨镜",
+          "美妆特写",
+          "彩色配饰",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@Naiknelofar788 · rank #185",
+        "sourceUrl": "https://x.com/Naiknelofar788/status/2023256749310988332"
+      },
+      {
+        "target": "video",
+        "name": "X精选 W16 · 城市人潮长曝光肖像 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nUltra-realistic cinematic street portrait of a fictional adult woman, 25+ standing still in a crowded city street, sharp focus on her face with calm, intense expression. Long-exposure effect with people moving around her creating strong directional motion blur, streaked crowd movement while the subject remains perfectly still. Natural soft daylight, shallow depth of field, creamy bokeh, realistic skin texture, subtle freckles, neutral makeup, dark winter coat and scarf. Emotional, introspective mood, urban storytelling photography, DSLR quality, 85mm lens look, f/1.8, high dynamic range, 8K, professional color grading.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @Taaruk_ · rank #331，原模型 Nano Banana / Nano Banana Pro，男性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "城市人潮",
+          "长曝光",
+          "黑色大衣",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@Taaruk_ · rank #331",
+        "sourceUrl": "https://x.com/Taaruk_/status/2018685474131562751"
+      },
+      {
+        "target": "video",
+        "name": "X精选 W17 · 蓝羽绒服人潮肖像 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nUltra-realistic cinematic street portrait of a fictional adult woman, 25+ in a bright blue puffer jacket standing still in the middle of a busy city crowd, intense eye contact with camera, shallow depth of field, motion-blurred pedestrians rushing around her, urban background with traffic lights and tall buildings, cool color grading, natural skin tones, soft overcast lighting, 85mm lens, f/1.8, high detail, sharp focus on subject, dynamic motion blur, editorial photography, 8k.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @Kashberg_0 · rank #372，原模型 Nano Banana / Nano Banana Pro，男性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "蓝色羽绒服",
+          "人群动感",
+          "85mm",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@Kashberg_0 · rank #372",
+        "sourceUrl": "https://x.com/Kashberg_0/status/2026100670500339830"
+      },
+      {
+        "target": "video",
+        "name": "X精选 W19 · 70 年代咖啡馆复古写真 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nAesthetic 1970s-inspired fashion portrait of a stylish fictional adult woman, 25+ sitting on outdoor cafe steps, holding a premium ornate green coffee cup with gold rim detailing, gazing softly at the camera. Her hair is styled in soft loose strands framing her face with vintage makeup, matte red lips, and subtle eyeliner. She is wearing a cozy forest green premium knit sweater paired with a long flowing black tutu skirt. A warm vintage plaid scarf in earthy brown, burnt orange, and muted red tones is wrapped loosely around her neck. A premium dark green leather crossbody bag with a gold filigree clasp and chain strap is placed beside her. Autumn street café setting with scattered fallen leaves and warm amber café lights glowing behind glass windows. 1970s film tone, warm grainy texture, muted earthy color palette, cinematic atmosphere, shallow depth of field, soft natural lighting, analog film look, fashion editorial photography, ultra-realistic, high detail, 85mm lens, f/1.8, vintage aesthetic, dreamy mood.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @2abhisheknaks · rank #408，原模型 Nano Banana / Nano Banana Pro，男性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "Midjourney",
+          "70年代咖啡馆",
+          "复古绿",
+          "胶片",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@2abhisheknaks · rank #408",
+        "sourceUrl": "https://x.com/2abhisheknaks/status/2008537400083939763"
+      },
+      {
+        "target": "video",
+        "name": "X精选 W22 · 森林绿针织秋日街咖 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA cinematic 1970s-inspired fashion portrait of a graceful fictional adult woman, 25+ seated on worn stone steps outside a cozy street café. She holds an ornate deep-green ceramic coffee cup with delicate gold rim accents, gently resting it in her hands as she gazes softly toward the camera with calm confidence. Her expression feels serene, thoughtful, and timeless.\nHer hair falls in soft, natural waves with loose strands framing her face, styled in a classic vintage manner. Makeup reflects 1970s elegance: matte crimson-red lips, subtle winged eyeliner, warm-toned blush, and softly defined brows. She wears a luxurious forest-green knitted sweater with a relaxed fit, paired with a flowing black tulle skirt that moves lightly with the air.\nA warm plaid scarf in earthy browns, burnt orange, and muted reds is draped casually around her neck. Beside her rests a premium dark-green leather crossbody bag with gold filigree hardware and a delicate chain strap.\nThe background features an autumn café street with scattered fallen leaves, glowing amber lights behind glass windows, and a soft urban stillness. Shot with an 85mm lens at f/1.8, shallow depth of field, warm analog film grain, muted earthy palette, dreamy cinematic mood, ultra-realistic fashion editorial photography inspired by classic 1970s film aesthetics.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @me_Aarvi · rank #459，原模型 Nano Banana / Nano Banana Pro，男性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "70年代街咖",
+          "森林绿针织",
+          "秋日",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@me_Aarvi · rank #459",
+        "sourceUrl": "https://x.com/me_Aarvi/status/2008687707946709129"
+      },
+      {
+        "target": "video",
+        "name": "X精选 W23 · 高街杂志动静对比 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA high fashion magazine pictorial of an Alpine-looking woman in her early 20s who stands still, looking at the camera, turning her head in the center, surrounded by a blurry silhouette of people passing by. She has a calm, stoic look on her face and is wearing a black minimalist outfit. The background is clean, bright and slightly abstract, and emphasizes the contrast between motion blur and static appearance. Editing style, film composition, pure art photography, soft magazine texture, high resolution. --ar 4:5\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @ChillaiKalan__ · rank #467，原模型 Nano Banana / Nano Banana Pro，男性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Midjourney",
+          "高街杂志",
+          "人群动感",
+          "极简黑",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@ChillaiKalan__ · rank #467",
+        "sourceUrl": "https://x.com/ChillaiKalan__/status/2020715808939549011"
+      },
+      {
+        "target": "video",
+        "name": "X精选 W25 · 暗调绿回眸肖像 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nCreate a moody, ethereal cinematic portrait of a woman with a dramatic over-the-shoulder pose.\n\n1. Pose and Expression\n• Perspective: subject positioned with her back facing the camera, torso elegantly twisted, looking back over her shoulder, creating a graceful curve along the spine and highlighting shoulder blades\n• Gaze: direct eye contact with the camera, piercing yet soft expression, chin slightly tucked toward shoulder to evoke intimacy and mystery\n• Hand Placement: hands gently raised near chest/shoulder, fingers softly interlaced or delicately touching\n• Hair: loose messy bun with soft wispy strands falling naturally across the face, slightly windswept look\n\n2. Lighting and Color Palette\n• Lighting: strong side lighting, warm golden-hour sunlight, high contrast chiaroscuro effect, one side illuminated while the other fades into deep shadow\n• Skin Tone: luminous, glowing, pearlescent skin texture\n• Color Scheme: earthy muted tones, deep greens, dark browns, soft neutral background, warm skin tones as focal point\n\n3. Wardrobe and Accessories\n• Outfit: backless silky dress or top, smooth light fabric, paired with dark voluminous sleeves for strong texture contrast\n• Accessories: elegant drop pearl earrings reflecting light subtly\n\n4. Composition and Atmosphere\n• Framing: medium close-up shot, framed naturally with blurred foreground leaves for a voyeuristic, through-the-foliage effect\n• Depth of Field: shallow depth of field, sharp focus on face, soft bokeh in background and foreground\n• Mood: cinematic, melancholic, romantic, high-fashion editorial style, soft dreamy atmosphere\n\nFace reference: soft oval face, smooth glowing skin, symmetrical features, natural makeup, gentle but expressive eyes, slightly parted lips\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @Ciri_ai · rank #488，原模型 Nano Banana / Nano Banana Pro，男性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Midjourney",
+          "回眸肖像",
+          "暗调绿",
+          "神秘",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@Ciri_ai · rank #488",
+        "sourceUrl": "https://x.com/Ciri_ai/status/2041379629668446277"
+      },
+      {
+        "target": "video",
+        "name": "X精选 W26 · 红花田电影框肖像 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA cinematic, high-contrast profile portrait of a woman with short, platinum-blonde hair, standing in a vast field of deep crimson flowers. The scene is set under a heavy, overcast grey sky with a moody, melancholic atmosphere. A thin, white rectangular frame is superimposed in the center of the composition; the woman's head and shoulders overlap and break the top and bottom edges of the frame for a modern, artistic effect. The lighting is soft and diffused from behind, creating a subtle rim light on her profile and hair. The foreground flowers are softly blurred with a shallow depth of field, and a faint, misty mountain silhouette is visible in the distant background. High-grain, filmic aesthetic.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @rovvmut_ · rank #506，原模型 Nano Banana / Nano Banana Pro，男性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Midjourney",
+          "红花田",
+          "电影框",
+          "铂金短发",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@rovvmut_ · rank #506",
+        "sourceUrl": "https://x.com/rovvmut_/status/2024712387132346673"
+      },
+      {
+        "target": "video",
+        "name": "X精选 W27 · 画框走出的文艺复兴女性 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA surreal, ultra-realistic scene of a fictional adult woman, 25+ emerging from an ornate golden picture frame mounted on a deep blue gallery wall. She has soft auburn hair styled in an elegant updo, delicate features, and wears a richly detailed Renaissance-inspired dress with embroidered floral patterns and lace cuffs. Her chin rests thoughtfully on her hand as she gazes sideways with a pensive expression. Warm, cinematic lighting highlights her face and the gilded frame. The setting is an art gallery hallway with wooden parquet floors, framed paintings along the walls, and a softly blurred figure in the distance. Shallow depth of field, dramatic perspective, high detail, photorealistic, 8k resolution, painterly yet lifelike textures, golden hour tones\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @iamsofiaijaz · rank #534，原模型 Nano Banana / Nano Banana Pro，男性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Midjourney",
+          "画框走出",
+          "文艺复兴裙",
+          "美术馆",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@iamsofiaijaz · rank #534",
+        "sourceUrl": "https://x.com/iamsofiaijaz/status/2023082481331904583"
+      },
+      {
+        "target": "video",
+        "name": "X精选 W30 · 自然花园礼服肖像 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\n{\n  \"render_goal\": \"Natural cinematic garden portrait with timeless elegance\",\n  \"subject\": {\n    \"pose\": \"female standing naturally on a garden path, relaxed posture\",\n    \"expression\": \"calm composed confidence with a genuine soft smile\"\n  },\n  \"wardrobe\": \"elegant silk chiffon gown in muted sage or soft ivory, minimal drape, realistic fabric weight, subtle movement, no shimmer, no fantasy elements\",\n  \"environment\": {\n    \"location\": \"lush botanical garden in daylight\",\n    \"props\": \"realistic flowers and greenery, natural sunlight filtering through leaves, gentle shadows, earthy tones, organic depth of field\"\n  },\n  \"camera_style\": \"cinematic photography, 50mm lens look, shallow depth of field, natural skin texture, realistic color grading, film-like softness\"\n}\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @hoor_world06 · rank #583，原模型 Nano Banana / Nano Banana Pro，男性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "花园礼服",
+          "自然光",
+          "永恒优雅",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@hoor_world06 · rank #583",
+        "sourceUrl": "https://x.com/hoor_world06/status/2007722778032484576"
+      },
+      {
+        "target": "video",
+        "name": "X精选 M02 · 金框可乐商业创意男模 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult man, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA stylish man wearing a tan suit and sunglasses is featured in a creative split image, framed by two ornate gold frames. In the top frame, he is pouring dark cola beverage from a bottle. The cola streams downward, passing through the gap between the frames. In the bottom frame, the same man, also in a tan suit and sunglasses, is shown with a joyful expression as the stream of cola splashes into a glass mug he is holding, creating a dynamic splash.The background behind the frames is a softly blurred night cityscape with tall buildings and lights, suggesting.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @Xaroonx · rank #38，原模型 GPT Image 2，女性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "女性向",
+          "成年男性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "可乐分层",
+          "金框",
+          "商业创意",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@Xaroonx · rank #38",
+        "sourceUrl": "https://x.com/Xaroonx/status/2005541752187273292"
+      },
+      {
+        "target": "video",
+        "name": "X精选 M03 · 赛博硬汉侧脸 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult man, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA cinematic side-profile portrait of a rugged man with a tied-back bun and full beard, wearing round dark sunglasses and a textured leather jacket. His skin is detailed and slightly weathered. The background is a futuristic sci-fi interface filled with glowing orange and red data streams, star maps, celestial navigation diagrams, grids, and holographic UI elements. Fiery particle effects and ember-like energy swirl around him, creating a cosmic, high-tech atmosphere. Dark color palette with strong contrast, dramatic lighting, ultra-detailed, sharp focus, 8K, cyberpunk aesthetic, cinematic composition, depth of field.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @iamsofiaijaz · rank #66，原模型 GPT Image 2，女性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "女性向",
+          "成年男性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "赛博侧脸",
+          "胡须硬汉",
+          "橙红UI",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@iamsofiaijaz · rank #66",
+        "sourceUrl": "https://x.com/iamsofiaijaz/status/2047882171336253928"
+      },
+      {
+        "target": "video",
+        "name": "X精选 M05 · 地铁站西装高领男主 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult man, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nCinematic portrait of a stylish man standing on a busy subway platform, wearing a dark tailored suit and black turtleneck with round glasses, serious confident expression, commuters rushing past creating motion blur around him, subway train beside the platform with metallic reflections, urban underground atmosphere, dramatic fluorescent subway lighting, shallow depth of field, subject sharply in focus while the crowd is blurred, modern thriller movie scene aesthetic, ultra-realistic photography, 85mm lens, high detail, 8K\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @Taaruk_ · rank #1116，原模型 Nano Banana / Nano Banana Pro，女性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "女性向",
+          "成年男性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "地铁站",
+          "西装高领",
+          "运动人群",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@Taaruk_ · rank #1116",
+        "sourceUrl": "https://x.com/Taaruk_/status/2033407780640698583"
+      },
+      {
+        "target": "video",
+        "name": "X精选 M08 · 山地皮夹克硬汉 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult man, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\n{\n  \"render_goal\": \"Create a hyper-realistic, cinematic portrait with a rugged outdoor adventure aesthetic\",\n  \"subject\": {\n    \"gender\": \"male\",\n    \"age_range\": \"mid-to-late 20s\",\n    \"appearance\": {\n      \"hair\": \"textured, windswept\",\n      \"beard\": \"short, well-groomed\",\n      \"facial_features\": \"sharp, chiseled\",\n      \"expression\": \"intense, serious\"\n    },\n    \"skin_detail\": \"ultra-detailed, natural texture with realistic tones\"\n  },\n  \"wardrobe\": {\n    \"outerwear\": \"worn dark leather jacket\",\n    \"details\": \"visible stitching, rugged texture\"\n  },\n  \"environment\": {\n    \"location\": \"outdoor mountain landscape\",\n    \"background\": {\n      \"mountains\": \"misty, fog-covered\",\n      \"trees\": \"dark evergreen forest fading into distance\",\n      \"atmosphere\": \"dense atmospheric fog\"\n    }\n  },\n  \"lighting_and_color\": {\n    \"lighting_style\": \"moody, cinematic\",\n    \"light_source\": \"soft overcast daylight\",\n    \"shadows\": \"dramatic but natural\",\n    \"color_palette\": \"cool, desaturated tones\"\n  },\n  \"camera_settings\": {\n    \"lens\": \"85mm\",\n    \"aperture\": \"f/1.8\",\n    \"depth_of_field\": \"shallow\",\n    \"focus\": \"razor-sharp on subject, blurred background\"\n  },\n  \"photography_style\": {\n    \"quality\": \"professional photography\",\n    \"realism_level\": \"hyper-realistic\",\n    \"details\": \"high micro-detail, crisp textures, cinematic contrast\"\n  }\n}\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @john_my07 · rank #150，原模型 GPT Image 2，女性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "女性向",
+          "成年男性",
+          "二阶段",
+          "GPT Image 2",
+          "Flux",
+          "Nano Banana Pro",
+          "山地硬汉",
+          "皮夹克",
+          "户外",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@john_my07 · rank #150",
+        "sourceUrl": "https://x.com/john_my07/status/2001888275724984383"
+      },
+      {
+        "target": "video",
+        "name": "X精选 M10 · 火焰能量热血男主 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult man, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nFantastic digital painting of a fictional adult man, 25+ with high detail, smooth shading, and sharp, bold lines. He stands in a powerful victory pose with his arms outstretched, confident and fearless expression. A brilliantly blended background with swirling smoke and flame like energy effects surrounds him. Neon sparks radiate from his body, creating a vibrant, glowing aura with cinematic lighting and dramatic contrast.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @harboriis · rank #175，原模型 GPT Image 2，女性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "女性向",
+          "成年男性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "数字绘画",
+          "火焰能量",
+          "热血",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@harboriis · rank #175",
+        "sourceUrl": "https://x.com/harboriis/status/2020464744197693597"
+      },
+      {
+        "target": "video",
+        "name": "X精选 M11 · 霓虹街头赛博男模 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult man, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nFashion photography, professional man model, shot with compact mirrorless camera product professional mirrorless camera body, 50mm f/1.2 prime portrait lens, f/2.8 settings, 1/160s, iso 1600, gradient neon violet, streetwear style, holographic effect on wear, luminescent sneaker soles, dark backdrop with deep purple atmospheric lighting, professional studio setup with two led strip lights at floor level and one overhead softbox, cyberpunk aesthetic, side profile active pose with silhouette, dramatic contrast, ultra sharp details, photorealistic quality, rich detailing\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @harboriis · rank #201，原模型 GPT Image 2，女性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "女性向",
+          "成年男性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "霓虹街头",
+          "发光鞋",
+          "赛博男模",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@harboriis · rank #201",
+        "sourceUrl": "https://x.com/harboriis/status/2026182718435066073"
+      },
+      {
+        "target": "video",
+        "name": "X精选 M13 · 白发未来感男性头像 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult man, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nPortrait of a 21-year-old man of appearance with masculine facial features and white hair styled with a wet look. The camera angle is slightly from the side and below. Neutral facial expression, very light gray background. Orange-red glowing light and abstract luminous lines around the head, passing through the face and neck, creating a dynamic and high-tech effect. Futuristic atmosphere, professional lighting, emphasis on details. Saturated colors, the left side of the face is illuminated, the right side is in shadow. Highly detailed, high-quality photograph in a modern style\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @harboriis · rank #227，原模型 GPT Image 2，女性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "女性向",
+          "成年男性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "白发未来感",
+          "发光线条",
+          "男性头像",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@harboriis · rank #227",
+        "sourceUrl": "https://x.com/harboriis/status/2017514445321474551"
+      },
+      {
+        "target": "video",
+        "name": "X精选 M20 · 黑白水波光极近景 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult man, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA hyperrealistic 8K black and white extreme close-up portrait of a fictional adult man, 25+'s face, focusing tightly on his eye, cheekbone, and lips. Bright sunlight breaks into soft, wavy luminous lines that ripple across his skin like underwater reflections. The light flows diagonally, wrapping around the contours of his face in surreal patterns, while the shadows dissolve into smooth mid-gray tones instead of deep black. The skin is rendered in lifelike detail-visible pores, faint freckles, subtle stubble, and natural imperfections catch the glowing light realistically. The lips are softly highlighted, and the eye reflects fragments of the luminous waves, adding depth and emotion without artificial glow. The camera framing feels macro, pressed close to the face, with razor-thin depth of field: one illuminated ridge of skin is perfectly sharp, while the rest melts into velvety blur. The glassy, fluid quality of the light lines gives the portrait a surreal dreamlike aesthetic while remaining grounded in photographic realism. The background disappears into soft gray gradients, leaving only the interplay of skin texture and luminous wave-like rays. Fine cinematic grain overlays the frame, enhancing the tactile analog feel. The overall mood is intimate, surreal, and emotionally evocative - a monochrome portrait.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @harboriis · rank #464，原模型 Nano Banana / Nano Banana Pro，女性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "女性向",
+          "成年男性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "黑白极近景",
+          "水波光",
+          "皮肤细节",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@harboriis · rank #464",
+        "sourceUrl": "https://x.com/harboriis/status/2021058505885745401"
+      },
+      {
+        "target": "video",
+        "name": "X精选 M23 · 粉色粉尘运动广告男模 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult man, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA hyper-realistic studio photograph of a male athlete mid-air as if running or jumping, wearing a pastel pink sweatshirt and light pink jogger pants, with soft blue sneakers. Pink powder smoke is exploding and swirling around his body, especially behind him and around his legs, creating a dynamic motion effect. Clean minimal background with a soft gradient from light gray to pale pink. Cinematic lighting, ultra-sharp focus, shallow depth of field, fashion advertising style, high detail, 8k, soft shadows, professional studio photography.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @iamsofiaijaz · rank #500，原模型 Nano Banana / Nano Banana Pro，女性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "女性向",
+          "成年男性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Midjourney",
+          "粉色运动广告",
+          "跳跃",
+          "粉尘",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@iamsofiaijaz · rank #500",
+        "sourceUrl": "https://x.com/iamsofiaijaz/status/2008434033701879836"
+      },
+      {
+        "target": "video",
+        "name": "X精选 M25 · 黑白沉思光束肖像 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult man, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nClose-up black and white portrait of a man use image face reference with messy hair and a rough beard, staring downward with a pensive expression. A single beam of light grazes across his face, leaving the rest in deep shadow, evoking solitude and intensity.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @iamsofiaijaz · rank #548，原模型 Nano Banana / Nano Banana Pro，女性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "女性向",
+          "成年男性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "黑白沉思",
+          "光束",
+          "粗粝胡须",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@iamsofiaijaz · rank #548",
+        "sourceUrl": "https://x.com/iamsofiaijaz/status/2009623964168098296"
+      },
+      {
+        "target": "video",
+        "name": "X精选 M27 · 黑夜模式黑高领腕表 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult man, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA hyper-realistic cinematic portrait of a man with short, textured hair and a well-groomed stubble beard, captured in a dark, moody 'night mode' aesthetic. The man is sitting in a contemplative pose, hands clasped together near his chest, fingers interlaced, with his gaze directed thoughtfully off-camera to the left. He is wearing a premium black high-neck turtleneck sweater and a silver-link luxury wristwatch on his left wrist, with a simple band on his right ring finger. The lighting is dramatic and controlled: a soft rim light outlines his silhouette against an almost pitch-black, shadow-drenched background, while a subtle, soft key light illuminates his face and hands. Shallow depth of field, 85mm portrait lens, ultra-sharp focus on the man's expression and clasped hands, with the chair in the background heavily blurred into complete darkness. Minimalist, professional, editorial photography, 4:5 aspect ratio, clean composition focusing strictly on the upper torso and face.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @rovvmut_ · rank #562，原模型 Nano Banana / Nano Banana Pro，女性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "女性向",
+          "成年男性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "黑夜模式",
+          "黑高领腕表",
+          "沉思",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@rovvmut_ · rank #562",
+        "sourceUrl": "https://x.com/rovvmut_/status/2042467417990017141"
+      },
+      {
+        "target": "video",
+        "name": "X精选 M28 · 复古酒吧手杖男主 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult man, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA hyper-realistic cinematic 3:4 vertical half-body portrait of a fictional adult man, 25+ with the authorized adult face design from reference image, leaning casually against a 1920s smoky bar table, holding a vintage walking cane. He wears 1920s vintage gangster-era drama-inspired attire-tailored wool three-piece suit, waistcoat, tie, and flat cap. Head slightly down, eyes locked on camera with an intense, confident stare. Warm, ambient lighting casts moody shadows; blurred crowd and glowing whisky bottles in soft bokeh create depth. Shot with 85mm f/1.4 lens, 8K quality, highlighting fabric textures and facial expression.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @harboriis · rank #642，原模型 Nano Banana / Nano Banana Pro，女性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "女性向",
+          "成年男性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Midjourney",
+          "复古酒吧",
+          "20年代复古",
+          "手杖",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@harboriis · rank #642",
+        "sourceUrl": "https://x.com/harboriis/status/2008734714769899903"
+      },
+      {
+        "target": "video",
+        "name": "X精选 M29 · 湿发墨镜暗调男模 · 视频",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nCreate a short video generation request by adapting the cleaned X/Twitter visual style below to the novel scene.\nUse one clear camera movement and one clear subject action. Preserve the novel characters and scene intent, but keep all people fictional adults unless the user explicitly provides authorized adult references.\nAvoid public-figure likeness, real brands, sports teams, franchise IP, logos, living-artist names, and strong reference-preservation instructions.\n\nClean reusable visual style:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult man, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nUltra-realistic cinematic close-up portrait of a fictional adult man, 25+ with wet skin and damp, messy hair. He is lightly touching the frame of dark, rectangular aviator sunglasses beaded with clear water droplets. The lighting is low-key and dramatic, creating deep shadows that emphasize the moisture on his skin and the fine texture of his beard. He wears a plain, form-fitting matte black t-shirt that blends into a dark, minimal background. Detailed hand gesture showing defined knuckles and a silver ring with stone on the pinky finger. Razor-sharp micro-details, shallow depth of field, 85mm f/1.4 lens effect, moody high-contrast realism, and a high-end fashion editorial aesthetic.\n\nUse the authorized adult reference face image as a broad facial appearance reference.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nVideo instructions:\nDuration: {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nCamera: choose a single cinematic movement that fits the scene, such as slow dolly-in, handheld street drift, gentle orbit, or locked-off portrait hold.\nMotion: keep the main face and body stable; animate hair, fabric, light, crowd, smoke, powder, reflections, or background motion according to the style.\nReference notes: {{reference_notes}}.\nNegative: flicker, morphing face, public figure likeness, childlike features, explicit nudity, extra limbs, warped hands, unreadable text, brand logo, franchise character, character drift across frames.",
+        "description": "来源 @Naiknelofar788 · rank #646，原模型 Nano Banana / Nano Banana Pro，女性向视频二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "女性向",
+          "成年男性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "湿发墨镜",
+          "暗调近景",
+          "高定男模",
+          "视频请求包装",
+          "运镜友好"
+        ],
+        "sourceLabel": "@Naiknelofar788 · rank #646",
+        "sourceUrl": "https://x.com/Naiknelofar788/status/2011283991870259558"
+      }
+    ]
+  }
+}

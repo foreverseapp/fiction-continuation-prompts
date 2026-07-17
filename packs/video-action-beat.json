@@ -1,0 +1,32 @@
+{
+  "manifest": {
+    "type": "prompt_template",
+    "title": "视频风格 · 单拍动作场面",
+    "summary": "动作戏视频包装：一个跟拍镜头 + 恰好一个有起止姿态的动作拍（冲刺 / 跃起 / 挥击 / 闪避），禁连招禁多人混战；物理真实与肢体畸变负面词全护栏。",
+    "language": "zh",
+    "tags": [
+      "视频",
+      "动作",
+      "跟拍",
+      "单拍",
+      "官方"
+    ],
+    "nsfwLevel": 0,
+    "declarations": {
+      "origin": "original",
+      "imageSource": "none",
+      "modelHint": "可灵 Kling 2.5+ / Veo——动作拍失败率偏高，建议高档位模型"
+    }
+  },
+  "payload": {
+    "target": "video",
+    "name": "视频风格 · 单拍动作场面",
+    "description": "一个跟拍 + 一个有起止的动作拍；禁连招禁多人混战。",
+    "tags": [
+      "视频",
+      "动作",
+      "跟拍"
+    ],
+    "prompt": "{{selected_text}}\n\nCamera: one tracking shot following the subject; keep the subject centered; no second camera movement.\nAction: exactly one physical beat completed within {{duration_seconds}} seconds — a sprint, a leap, a swing, a dodge — with a clear start pose and end pose; no combos, no multi-character melee.\nAspect ratio: {{aspect_ratio}}.\nLighting & mood: high-contrast dramatic light; motion blur allowed on fast limbs; dust or debris accents where fitting.\nPhysics: real gravity and momentum; fabric and hair react to motion naturally.\nConsistency: the subject's face and outfit stay stable; background is continuous, nothing teleports.\nNegative: extra limbs, warped hands, body distortion, flicker, frame jitter, scene cut, unintended slow motion, unreadable text, watermark, logo."
+  }
+}

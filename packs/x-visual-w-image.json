@@ -1,0 +1,645 @@
+{
+  "manifest": {
+    "type": "prompt_template",
+    "title": "X 精选女主视觉 · 30 图片风格包",
+    "summary": "从 X/Twitter 公开高热生图提示词整理迁移的 30 张女主视觉风格模板（男性向），电影感人像/棚拍/街拍/时尚编辑风；二阶段图片请求包装，导入后在阅读器图片召唤单「模板 → 导入更多」使用。",
+    "language": "zh",
+    "tags": [
+      "X/Twitter精选",
+      "男性向",
+      "成年女性",
+      "图片",
+      "写实",
+      "二阶段"
+    ],
+    "nsfwLevel": 0,
+    "declarations": {
+      "origin": "derivative",
+      "imageSource": "none",
+      "modelHint": "Seedream 5.0（写实批量首选，出图须验 logo）/ Nano Banana Pro / GPT Image 2（禁词可靠）"
+    }
+  },
+  "payload": {
+    "prompt": "从 X/Twitter 公开高热生图提示词整理迁移的 30 张女主视觉风格模板（男性向），电影感人像/棚拍/街拍/时尚编辑风；二阶段图片请求包装，导入后在阅读器图片召唤单「模板 → 导入更多」使用。",
+    "templates": [
+      {
+        "target": "image",
+        "name": "X精选 W01 · 电影感女性近景肖像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nHyper-realistic cinematic Create an 8k close-up portrait of a beautiful woman with medium, brown, slightly wind-swept hair falling across her face. Her striking, light-colored eyes gaze upwards and to the right, catching a sharp, diagonal beam of natural light that illuminates the high points of her cheekbone, nose, and plump, fair skin, glossy, mauve-toned lips a slightly light weight silk shirt. The rest of her face and the background are cast in deep,dramatic shadow (chiaroscuro) emphasizing the play of light and shadow Subtle textures of her dark clothing are visible on her left shoulder. The image should capture a mysterious and introspective mood, with incredible detail in her skin, hair strands, and the subtle reflections in her eyes and lips.\nOutfit should white.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @Naiknelofar788 · rank #19，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Flux",
+          "Nano Banana Pro",
+          "电影感近景",
+          "自然皮肤",
+          "阴影",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@Naiknelofar788 · rank #19",
+        "sourceUrl": "https://x.com/Naiknelofar788/status/2028853502358003808"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W02 · 俯拍城市自拍 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\n{\n  \"type\": \"image_generation_prompt\",\n  \"language\": \"en\",\n  \"style\": \"hyper-realistic cinematic selfie photography\",\n  \"aspect_ratio\": \"9:16\",\n  \"reference_guidance\": {\n    \"optional_authorized_adult_reference\": true,\n    \"visual_continuity_if_authorized\": true,\n    \"avoid_unwanted_face_drift\": true,\n    \"alter_skin\": false,\n    \"alter_hair\": false,\n    \"alter_gender\": false,\n    \"notes\": \"Keep broad authorized adult appearance cues such as face proportions, skin texture, hair, glasses, age range, and gender presentation when a valid reference is explicitly provided. No synthetic skin or sculptural look.\"\n  },\n  \"subject\": {\n    \"gender\": \"female\",\n    \"capture_method\": \"selfie taken by the subject herself\",\n    \"pose\": {\n      \"selfie_arm\": {\n        \"description\": \"one arm fully straight and completely extended upward holding the camera that takes the selfie\",\n        \"visibility\": \"arm clearly visible, straight and dominant in frame\",\n        \"camera_visibility\": \"the selfie camera device itself must NOT be visible in the frame\"\n      },\n      \"product_arm\": {\n        \"description\": \"the other arm fully extended toward the camera holding the attached compact mirrorless camera product\",\n        \"importance\": \"product is closest to the camera and visually dominant\"\n      },\n      \"head\": {\n        \"tilt\": \"slightly tilted toward the selfie camera\"\n      },\n      \"expression\": \"natural and relaxed facial expression\"\n    },\n    \"body_visibility\": \"full body visible from head to toe\",\n    \"feet\": \"feet clearly touching the road surface\"\n  },\n  \"composition\": {\n    \"perspective\": \"natural selfie perspective at chest height\",\n    \"camera_angle\": \"extreme top-down angle, camera above the subject looking directly downward\",\n    \"layer_depth\": [\n      \"product (closest to camera)\",\n      \"face\",\n      \"full body\",\n      \"city environment (background)\"\n    ]\n  },\n  \"scale_and_perspective\": {\n    \"effect\": \"forced perspective\",\n    \"subject_scale\": \"the woman appears extremely giant\",\n    \"buildings_scale\": \"buildings appear much smaller, reaching no higher than her knees\",\n    \"dominance\": \"the subject visually dominates the entire scene\",\n    \"realism\": \"inspiring scale while remaining physically believable\"\n  },\n  \"environment\": {\n    \"location\": \"real urban intersection\",\n    \"elements\": [\n      \"pedestrian crosswalk\",\n      \"road markings\",\n      \"traffic signs\",\n      \"cars\",\n      \"bicycles\",\n      \"pedestrians at realistic human scale\"\n    ],\n    \"setting\": \"ground-level urban environment\"\n  },\n  \"lighting\": {\n    \"type\": \"natural daylight\",\n    \"conditions\": \"clear or lightly cloudy sky\",\n    \"shadows\": \"soft and realistic\",\n    \"restrictions\": \"no fantasy or dramatic lighting\"\n  },\n  \"product_rules\": {\n    \"usage\": \"use a generic compact mirrorless camera product with no real logo or brand marks\",\n    \"distortion\": \"none\",\n    \"logo\": \"none; remove any real logo\",\n    \"appearance\": \"natural reflections and realistic highlights only\"\n  },\n  \"camera_quality\": {\n    \"realism\": \"maximum photorealism\",\n    \"depth\": \"clear separation of foreground, subject, and background\",\n    \"artifacts\": \"none\"\n  },\n  \"constraints\": [\n    \"No AI-art look\",\n    \"No plastic or sculpted skin\",\n    \"No distortion of face or body\",\n    \"No extra limbs or incorrect anatomy\",\n    \"No text or watermarks\",\n    \"No visible selfie camera device\"\n  ],\n  \"output_goal\": \"Create a hyper-realistic cinematic selfie image of a woman using her authorized adult character appearance, captured from an extreme top-down perspective in a real urban crosswalk, with forced perspective scale, natural daylight, and a compact mirrorless camera product prominently held toward the lens.\"\n}\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @saniaspeaks_ · rank #25，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Nano Banana Pro",
+          "自拍俯拍",
+          "城市场景",
+          "构图一致性",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@saniaspeaks_ · rank #25",
+        "sourceUrl": "https://x.com/saniaspeaks_/status/2009834337043394622"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W03 · 网球奢侈运动广告 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nAvant-garde sports fashion advertisement, oversized tennis racket positioned like monumental sculpture, female athlete seated casually on the strings as if a suspended lounge, giant word “PRECISION” in bold typography behind, crisp white studio backdrop, reflective court-like floor, luxury sportswear editorial aesthetic, cinematic lighting, ultra-clean composition, 1:1\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @aronhouyu · rank #43，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "Nano Banana Pro",
+          "运动广告",
+          "网球",
+          "奢侈品海报",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@aronhouyu · rank #43",
+        "sourceUrl": "https://x.com/aronhouyu/status/2047989228274118901"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W04 · 冷灰棚拍头像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nUltra-realistic studio portrait of a fictional adult woman, 25+, front-facing, centered composition, symmetrical face, pale skin with soft cheeks and nose, light gray-blue eyes with a subtle dark limbal ring, soft neutral makeup, slightly glossy natural lips, faint smoky eyeliner, dark brown slightly messy hair with wispy bangs framing the forehead, a few loose strands around the face, wearing a dark gray fitted turtleneck sweater, small silver hoop earrings, calm neutral expression, looking directly into the camera, soft diffused cinematic lighting from the front and side, smooth gradient dark background, shallow depth of field, 85mm lens look, f1.8, ultra sharp focus, hyper-detailed skin texture, photorealistic, 8k, high dynamic range, professional studio photography, no text, no watermark, no logo, no signature, no artifacts.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @Naiknelofar788 · rank #55，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Flux",
+          "Nano Banana Pro",
+          "棚拍头像",
+          "冷灰眼神",
+          "黑高领",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@Naiknelofar788 · rank #55",
+        "sourceUrl": "https://x.com/Naiknelofar788/status/2011645375460057533"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W05 · 红兜帽高对比美妆 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nExtreme close-up portrait of a woman with piercing green eyes and bold, matte red lips, her face framed by a vibrant red textured hood. Dramatic cinematic lighting creates sharp shadows across her features, with fine strands of dark black hair blowing across her face. High-fashion editorial photography style, hyper-realistic, sharp focus, intense gaze, and a high-contrast color palette of deep reds and blacks.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @Naiknelofar788 · rank #69，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Flux",
+          "红色兜帽",
+          "美妆近景",
+          "高对比",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@Naiknelofar788 · rank #69",
+        "sourceUrl": "https://x.com/Naiknelofar788/status/2020789772617478217"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W06 · 黑羽毛暗黑梦幻肖像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\n{\n  \"image_style\": \"surreal, dark cinematic, ethereal\",\n  \"subject\": {\n    \"person\": \"woman with features of reference image\",\n    \"pose\": \"head tilted back, eyes closed, expression of freedom and release\",\n    \"framing\": \"close-up portrait from chest upward\",\n    \"clothing\": \"long-sleeve blouse made of organic, layered deep matte black raven feathers\",\n    \"accessories\": \"large black hoop earrings\"\n  },\n  \"visual_effects\": {\n    \"hair\": \"loose, dynamically suspended, blowing upward and forward by wind\",\n    \"dissolving_elements\": [\n      \"feathers and hair merging with black ink splatters\",\n      \"charcoal dust\",\n      \"wisps of dark smoke\"\n    ],\n    \"face_details\": \"fine black ink splatters and wisps spreading across face and neck\"\n  },\n  \"environment\": {\n    \"background\": \"smoky gray, moody atmosphere\",\n    \"elements\": \"thick, dense, layered smoke swirling throughout the frame\"\n  },\n  \"technical_aspects\": {\n    \"resolution\": \"high-resolution\",\n    \"lighting\": \"cinematic, moody, diffused through smoke\"\n  }\n}\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @saniaspeaks_ · rank #81，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "黑羽毛",
+          "暗黑梦幻",
+          "风感",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@saniaspeaks_ · rank #81",
+        "sourceUrl": "https://x.com/saniaspeaks_/status/2007661583246471621"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W07 · 紫色霓虹时尚人像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\n{\n  \"image_type\": \"studio fashion portrait photography\",\n  \"resolution_target\": \"8K ultra high definition\",\n  \"aspect_ratio\": \"portrait (vertical)\",\n  \"composition\": {\n    \"framing\": \"medium portrait\",\n    \"crop\": \"head to mid-torso\",\n    \"subject_position\": \"slightly right of center\",\n    \"camera_angle\": \"eye-level\",\n    \"pose\": {\n      \"body_orientation\": \"three-quarter turn to the left\",\n      \"head_orientation\": \"turned toward camera\",\n      \"arm_position\": \"one arm raised with hand placed behind or on top of head, other arm lowered and relaxed\"\n    }\n  },\n  \"subject\": {\n    \"gender_presentation\": \"female\",\n    \"age_range\": \"young adult\",\n    \"skin_tone\": \"light to medium\",\n    \"facial_expression\": {\n      \"expression\": \"neutral to mildly serious\",\n      \"gaze_direction\": \"directly at camera\",\n      \"emotion\": \"confident, composed\"\n    },\n    \"face_details\": {\n      \"face_shape\": \"oval\",\n      \"complexion\": \"smooth, even\",\n      \"makeup\": {\n        \"eyes\": \"defined eyeliner and mascara\",\n        \"lips\": \"deep muted red or berry tone lipstick\",\n        \"overall\": \"moderate, polished makeup\"\n      },\n      \"piercings\": [\n        \"small nose ring on left nostril\"\n      ]\n    },\n    \"eyes\": {\n      \"visibility\": \"partially visible through tinted glasses\",\n      \"eyewear\": {\n        \"type\": \"narrow rectangular sunglasses\",\n        \"lens_color\": \"dark tinted\",\n        \"frame\": \"thin metal frame\",\n        \"position\": \"worn low on the bridge of the nose\"\n      }\n    },\n    \"hair\": {\n      \"color\": \"medium brown with strong magenta/purple lighting highlights\",\n      \"length\": \"long\",\n      \"style\": \"loose, softly wavy\",\n      \"parting\": \"center part\"\n    }\n  },\n  \"clothing_and_accessories\": {\n    \"outerwear\": {\n      \"type\": \"faux fur coat\",\n      \"color\": \"dark gray to black\",\n      \"texture\": \"thick, plush, high-volume fur\",\n      \"fit\": \"oversized\",\n      \"wearing_style\": \"draped loosely off the shoulders\"\n    },\n    \"inner_clothing\": {\n      \"type\": \"sleeveless top\",\n      \"color\": \"black\",\n      \"neckline\": \"straight or slightly scooped\"\n    },\n    \"jewelry\": {\n      \"necklace\": {\n        \"type\": \"thin chain necklace\",\n        \"material\": \"metallic\",\n        \"visibility\": \"clearly visible at collarbone\"\n      }\n    }\n  },\n  \"lighting\": {\n    \"style\": \"studio lighting\",\n    \"primary_light\": {\n      \"direction\": \"front-left\",\n      \"quality\": \"soft but directional\"\n    },\n    \"accent_lighting\": {\n      \"color\": \"magenta/purple\",\n      \"placement\": \"from above and behind, especially on hair and shoulders\"\n    },\n    \"contrast\": \"medium to high\",\n    \"shadow_detail\": \"soft shadows with smooth falloff\"\n  },\n  \"background\": {\n    \"type\": \"studio backdrop\",\n    \"color\": \"deep purple gradient\",\n    \"texture\": \"smooth, seamless\",\n    \"depth\": \"no visible background objects\"\n  },\n  \"color_palette\": {\n    \"dominant_colors\": [\n      \"purple\",\n      \"magenta\",\n      \"black\",\n      \"dark gray\"\n    ],\n    \"accent_colors\": [\n      \"skin tones\",\n      \"metallic silver\"\n    ]\n  },\n  \"image_quality\": {\n    \"sharpness\": \"high\",\n    \"detail_level\": \"very high\",\n    \"noise\": \"minimal to none\",\n    \"dynamic_range\": \"wide\"\n  },\n  \"overall_style\": {\n    \"aesthetic\": \"fashion editorial\",\n    \"mood\": \"moody, stylish, confident\",\n    \"era_influence\": \"modern\"\n  }\n}\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @meng_dagg695 · rank #97，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "Nano Banana Pro",
+          "紫色霓虹",
+          "太阳镜",
+          "夜场时尚",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@meng_dagg695 · rank #97",
+        "sourceUrl": "https://x.com/meng_dagg695/status/2003650158064730620"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W08 · 赛博数学投影眼镜肖像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA futuristic cyber-aesthetic portrait of a fictional adult woman, 25+ wearing glowing neon-yellow glasses, with luminous mathematical equations projected across her face and jacket. Soft bokeh blue lights in the background create a high-tech atmosphereHyper-realistic detail, sharp eyes, smooth skin, and vivid color contrast. Sci-fi digital-glow style, immersive and modern.\" Her expression is calm and focused. The lighting is vibrant and cinematic, with reflections on the glasses and warm yellow highlights on her clothing.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @Naiknelofar788 · rank #130，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "赛博眼镜",
+          "数学投影",
+          "科技感",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@Naiknelofar788 · rank #130",
+        "sourceUrl": "https://x.com/Naiknelofar788/status/2014990545345810674"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W09 · 社媒破屏黄色短发角色 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA creative 3D photo manipulation of a social media profile interface, featuring a surprised fictional adult woman, 25+ with short messy yellow hair, round glasses, and expressive wide eyes, wearing a sleeveless yellow top. She is breaking through a torn paper effect from the screen, holding the ripped edges with both hands. The tear reveals a dark background behind her, adding depth. The UI resembles a modern social media profile page with profile picture, username “Noor 🌸”, verified badge, bio text, and follower stats. Top banner shows a black-and-white close-up of eyes. Clean minimal layout, soft shadows, realistic lighting, high detail, depth-of-field, ultra-realistic textures, cinematic composition, vibrant color contrast, trending AI art style, 4K resolution.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @Noor_ul_ain43 · rank #145，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "社媒界面",
+          "破屏3D",
+          "黄色短发",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@Noor_ul_ain43 · rank #145",
+        "sourceUrl": "https://x.com/Noor_ul_ain43/status/2048088005836173316"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W10 · 球场手机自拍 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\n{\n  \"type\": \"image_generation_prompt\",\n  \"language\": \"en\",\n  \"style\": \"realistic smartphone photography, vibrant sports atmosphere\",\n  \"aspect_ratio\": \"3:4\",\n  \"reference_guidance\": {\n    \"optional_authorized_adult_reference\": true,\n    \"visual_continuity_if_authorized\": true,\n    \"avoid_unwanted_face_drift\": true,\n    \"keep_adult_character_design_coherent\": true,\n    \"notes\": \"Use an authorized adult reference only when explicitly provided. Keep the authorized adult reference appearance broadly consistent in facial proportions, skin texture, and hair, without copying any public person.\"\n  },\n  \"subject\": {\n    \"gender\": \"female\",\n    \"pose\": {\n      \"type\": \"selfie-style pose\",\n      \"orientation\": \"facing the camera\",\n      \"action\": \"static moment, as if pausing to take a selfie\"\n    },\n    \"expression\": \"serious, confident, and admiring\",\n    \"appearance\": {\n      \"hair\": \"visually coherent with the authorized adult character design\",\n      \"accessories\": [\n        \"aviator-style sunglasses with gold frame\",\n        \"diamond stud earring in the right ear\",\n        \"silver chain necklace with a pendant\"\n      ]\n    },\n    \"wardrobe\": {\n      \"top\": \"luxury sports club jersey with generic sponsor-panel styling\"\n    }\n  },\n  \"composition\": {\n    \"framing\": \"centered composition\",\n    \"foreground\": \"woman occupying the first plane\",\n    \"background\": \"football stadium and crowd\",\n    \"perspective\": \"first-person selfie perspective\"\n  },\n  \"environment\": {\n    \"location\": \"packed football stadium\",\n    \"elements\": [\n      \"vibrant green football pitch\",\n      \"crowded stands full of fans\",\n      \"energetic stadium atmosphere\"\n    ],\n    \"weather\": \"cloudy sky\",\n    \"mood\": \"excitement, celebration, pride\"\n  },\n  \"lighting\": {\n    \"type\": \"natural daylight\",\n    \"conditions\": \"bright but diffused due to cloudy sky\",\n    \"effects\": [\n      \"vivid colors\",\n      \"balanced exposure\",\n      \"clear facial details\"\n    ]\n  },\n  \"camera\": {\n    \"device_style\": \"smartphone rear camera\",\n    \"shot_type\": \"selfie-style medium close-up\",\n    \"focus\": \"sharp focus on the subject with slightly softened background\",\n    \"quality\": \"high sharpness and clarity\"\n  },\n  \"quality\": {\n    \"realism\": \"highly realistic\",\n    \"color\": \"vibrant and true-to-life\",\n    \"detail_level\": \"clear textures on clothing, face, and stadium\"\n  },\n  \"constraints\": [\n    \"Keep broad adult character appearance coherent when authorized reference is provided\",\n    \"No stylization or artistic filters\",\n    \"No distortion of body or face\",\n    \"No text overlays or watermarks\",\n    \"Maintain realistic proportions and lighting\"\n  ],\n  \"output_goal\": \"Create a realistic, selfie-style photo of a woman wearing a luxury sports club jersey in front of a packed football stadium, preserving broad authorized adult character appearance and conveying pride and admiration within a vibrant match-day atmosphere.\"\n}\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @saniaspeaks_ · rank #162，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Nano Banana Pro",
+          "体育自拍",
+          "球场",
+          "真实手机感",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@saniaspeaks_ · rank #162",
+        "sourceUrl": "https://x.com/saniaspeaks_/status/2010667809014264132"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W11 · 极简智能手表产品广告 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nMinimalist commercial ad featuring oversized white smartwatch, ultra-clean design. A fictional adult woman, 25+ in all-white outfit leans casually against the giant watch, relaxed confident pose, eyes closed, also wearing the same smartwatch on her wrist. Soft gradient blue background with large bold white “minimal smartwatch brand” text behind. Glossy reflective floor, soft studio lighting, modern high-end fashion/product photography. Small top-right text “No signature or watermark text”. Bottom center tagline in small white font: “Stay connected, move smarter.”\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @MrDasOnX · rank #172，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "智能手表广告",
+          "极简蓝白",
+          "产品大片",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@MrDasOnX · rank #172",
+        "sourceUrl": "https://x.com/MrDasOnX/status/2048643867222962518"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W12 · 高级黑西装女模 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nfull body female model in confident fashion pose (one leg slightly raised, relaxed luxury stance), wearing oversized black blazer, fitted black crop top, high-waisted baggy blue denim jeans, black heels, slim sunglasses, holding a small black handbag, clean long hair, sharp facial features\nminimal luxury studio background, soft beige gradient wall, smooth shadows, editorial lighting, high-end fashion campaign style\nlarge embossed “PREMIUM” text in background, subtle 3D depth, tone-on-tone color blending with wall, elegant and soft\nkeep “BAGGY” text bold and minimal near bottom, modern premium sans-serif font\nadd a non-readable abstract designer-style emblem in the top-right area, clean spacing, luxury typography\nultra realistic, sharp focus, premium color grading, soft highlights, depth of field, magazine-quality, clean composition, no clutter\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @auqibhabib · rank #184，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "高级街头",
+          "黑西装",
+          "Premium 字幕",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@auqibhabib · rank #184",
+        "sourceUrl": "https://x.com/auqibhabib/status/2048615041566449922"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W13 · 花瓣墨镜美妆近景 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nLow-angle close-up portrait of a platinum blonde woman wearing oversized sculptural sunglasses crafted from delicate translucent layered flower petals in vibrant magenta, amber, and lilac hues, subtle silk texture visible in each petal with soft golden light passing through the edges, an extravagant couture choker necklace constructed from densely layered matching petals wrapping seamlessly around her entire neck with dimensional depth and organic curvature, her chin slightly lifted with a confident sculpted jawline, subtle freckles dusted across the bridge of her nose, naturally hydrated glossy lips with a soft highlight along the cupid’s bow, fine platinum hair strands gently lifted by a warm breeze with delicate motion at the ends, standing against a softly textured architectural backdrop of warm terracotta walls washed in golden sunset light with cascading lilac bougainvillea and amber-toned stone details, background melting into creamy magenta and lavender bokeh with soft atmospheric glow, rich golden hour sunlight illuminating her face evenly with gentle shadow contouring, warm reflected light from terracotta surfaces enhancing skin luminosity, faint rim light outlining her hair and shoulders, ultra-photorealistic high-fashion editorial photography, cinematic jewel-toned color grading balancing amber highlights with soft lilac shadows and magenta accents, shallow depth of field with elegant telephoto compression, razor-sharp focus on eyelashes and petal contours, shot on a flagship full-frame mirrorless camera, 70–200mm lens at 135mm, f/2, ISO 125, 1/1000s, professional editorial sharpness, museum-quality detail, vertical 2:3 composition with eye aligned along upper third\n\n–ar 2:3 –v 6 –s 900 –q 3 –style raw –no text, harsh shadows, lens distortion, oversaturation, artifacts, artificial glow\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @Naiknelofar788 · rank #185，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "花瓣墨镜",
+          "美妆特写",
+          "彩色配饰",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@Naiknelofar788 · rank #185",
+        "sourceUrl": "https://x.com/Naiknelofar788/status/2023256749310988332"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W14 · 部落妆半脸艺术肖像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA dramatic ultra-realistic portrait of a woman shown in extreme close-up, only half of her face visible. Her skin is painted with bold tribal markings in deep red, navy blue, and muted earth tones, layered with rough textures and symbolic patterns. One striking light-blue eye is sharply in focus, conveying strength, resilience, and quiet intensity. She wears weathered fabric and woven textiles around her head, with frayed edges and smallwooden beads, suggesting ancient or nomadic culture. Cinematic lighting with soft shadows, shallow depth of field, dark neutral background, hyper-detailed skin texture, painterly realism, 8K quality, editorial poster style, moody and powerful atmosphere.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @Naiknelofar788 · rank #199，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "部落妆",
+          "半脸近景",
+          "艺术肖像",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@Naiknelofar788 · rank #199",
+        "sourceUrl": "https://x.com/Naiknelofar788/status/2015094660725940712"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W15 · 高级时装封面 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA breathtaking luxury fashion magazine cover. Large bold non-readable silver serif masthead-like graphic shapes elegantly placed at the very top of the frame, slightly transparent and overlapping the model's hair — closely like a high-end fashion magazine masthead. Clean cream-white background, seamless studio, soft warm-toned lighting.\n\nA fictional adult woman, 25+, graceful and beautiful with soft mature facial features, full lips, expressive green eyes with long lashes, and long silky chocolate brown wavy hair cascading freely over both shoulders. She sits gracefully — upper body leaning slightly forward, one arm resting on her knee, the other hand delicately touching her jaw, her gaze looking slightly upward and off-camera with a soft mysterious expression — elegant and effortless.\n\nShe wears a dramatic floor-length dusty rose blush satin ballgown with exaggerated sculptural puff shoulders that billow outward like rose petals — the bodice is an opaque champagne silk organza embroidered with tiny pearl and crystal details, fitted through the waist and blooming into an enormous tiered skirt pooling around her. The fabric catches the light with a soft luminous sheen.\n\nMagazine text overlaid naturally into the composition — left side in deep charcoal navy small serif caps: non-readable left-side editorial micro-typography — right side: non-readable right-side editorial micro-typography — bottom of frame in large elegant serif display font, slightly transparent: non-readable large translucent editorial title shapes\nVertical 9:13 format. Ultra photorealistic, 8K, no stray readable text beyond non-readable editorial typography shapes, cinematic color grading.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @Ozayrr_irl · rank #225，原模型 GPT Image 2，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "GPT Image 2",
+          "Midjourney",
+          "杂志封面",
+          "粉色礼服",
+          "银色字体",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@Ozayrr_irl · rank #225",
+        "sourceUrl": "https://x.com/Ozayrr_irl/status/2047541284005453933"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W16 · 城市人潮长曝光肖像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nUltra-realistic cinematic street portrait of a fictional adult woman, 25+ standing still in a crowded city street, sharp focus on her face with calm, intense expression. Long-exposure effect with people moving around her creating strong directional motion blur, streaked crowd movement while the subject remains perfectly still. Natural soft daylight, shallow depth of field, creamy bokeh, realistic skin texture, subtle freckles, neutral makeup, dark winter coat and scarf. Emotional, introspective mood, urban storytelling photography, DSLR quality, 85mm lens look, f/1.8, high dynamic range, 8K, professional color grading.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @Taaruk_ · rank #331，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "城市人潮",
+          "长曝光",
+          "黑色大衣",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@Taaruk_ · rank #331",
+        "sourceUrl": "https://x.com/Taaruk_/status/2018685474131562751"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W17 · 蓝羽绒服人潮肖像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nUltra-realistic cinematic street portrait of a fictional adult woman, 25+ in a bright blue puffer jacket standing still in the middle of a busy city crowd, intense eye contact with camera, shallow depth of field, motion-blurred pedestrians rushing around her, urban background with traffic lights and tall buildings, cool color grading, natural skin tones, soft overcast lighting, 85mm lens, f/1.8, high detail, sharp focus on subject, dynamic motion blur, editorial photography, 8k.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @Kashberg_0 · rank #372，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "蓝色羽绒服",
+          "人群动感",
+          "85mm",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@Kashberg_0 · rank #372",
+        "sourceUrl": "https://x.com/Kashberg_0/status/2026100670500339830"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W18 · 耳机九宫格生活方式 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\n3×3 storyboard grid, nine panels, same subject and outfit, consistent teal studio background, soft diffused lighting, clean editorial lifestyle photography\nyoung East Asian woman, natural makeup, black hair tied back, wearing white fitted top, blue/cream color-block cardigan with red strap, blue jeans, sneakers, pastel blue over-ear wireless headphones\npanel sequence (left→right, top→bottom): 1 standing adjusting headphones, front view\n2 close-up portrait touching earcup\n3 side profile sitting on tall stool\n4 lying on stomach with cassette tapes + retro player\n5 extreme close-up headphones + face detail\n6 tilted head smiling portrait\n7 low-angle crouch reaching headphones toward camera\n8 forced perspective product shot, headphones close to lens\n9 lying on back relaxed pose\nstyle: minimal, pastel tones, soft shadows, sharp focus, commercial product photography, consistent framing, balanced grid layout, mix of wide/medium/close shots\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @oggii_0 · rank #407，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "GPT Image 2",
+          "耳机九宫格",
+          "青绿色棚拍",
+          "生活方式",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@oggii_0 · rank #407",
+        "sourceUrl": "https://x.com/oggii_0/status/2042288316868149748"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W19 · 70 年代咖啡馆复古写真 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nAesthetic 1970s-inspired fashion portrait of a stylish fictional adult woman, 25+ sitting on outdoor cafe steps, holding a premium ornate green coffee cup with gold rim detailing, gazing softly at the camera. Her hair is styled in soft loose strands framing her face with vintage makeup, matte red lips, and subtle eyeliner. She is wearing a cozy forest green premium knit sweater paired with a long flowing black tutu skirt. A warm vintage plaid scarf in earthy brown, burnt orange, and muted red tones is wrapped loosely around her neck. A premium dark green leather crossbody bag with a gold filigree clasp and chain strap is placed beside her. Autumn street café setting with scattered fallen leaves and warm amber café lights glowing behind glass windows. 1970s film tone, warm grainy texture, muted earthy color palette, cinematic atmosphere, shallow depth of field, soft natural lighting, analog film look, fashion editorial photography, ultra-realistic, high detail, 85mm lens, f/1.8, vintage aesthetic, dreamy mood.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @2abhisheknaks · rank #408，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "Midjourney",
+          "70年代咖啡馆",
+          "复古绿",
+          "胶片",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@2abhisheknaks · rank #408",
+        "sourceUrl": "https://x.com/2abhisheknaks/status/2008537400083939763"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W20 · 酒吧优雅时尚生活方式 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nYoung beautiful woman with long wavy hair, elegant sleeveless polka dot midi dress black and white pattern, sitting thoughtfully at stylish wine bar counter, hand near lips, luxury wine bottles wall background, designer-style navy blue mini bag with silk scarf, gold jewelry, sophisticated chic atmosphere, soft warm lighting, cinematic, highly detailed, realistic\n\nUse the authorized adult reference face only as the facial appearance guide. Do not copy any public person, real model, or unrelated dataset look.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @2abhisheknaks · rank #440，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "GPT Image 2",
+          "酒吧优雅",
+          "设计师包袋",
+          "生活方式",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@2abhisheknaks · rank #440",
+        "sourceUrl": "https://x.com/2abhisheknaks/status/2011378277001363610"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W21 · 护肤流程九宫格 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\n{\n  \"subject\": {\n    \"person\": \"Woman, appears to be in her 20s or 30s\",\n    \"pose_and_expression\": [\n      \"Standing by window, looking out, relaxed\",\n      \"Reaching for bottle on counter, hand focus\",\n      \"Looking in mirror, slight smile\",\n      \"Hand dispensing serum from bottle, close-up\",\n      \"Serum drop on fingertip, macro shot\",\n      \"Applying serum to face, eyes closed, serene\",\n      \"Face close-up, eyes closed, content\",\n      \"Bottle and orchid on counter, still life\",\n      \"Walking away from camera, standing by window\"\n    ]\n  },\n  \"clothing\": {\n    \"items\": \"White robe, white pajamas/loungewear\",\n    \"material\": \"Soft, flowing fabric\",\n    \"style\": \"Casual, luxurious\"\n  },\n  \"hair\": {\n    \"color\": \"Dark brown\",\n    \"style\": \"Pulled back, neat bun or ponytail\"\n  },\n  \"face\": {\n    \"makeup\": \"Natural, minimal\",\n    \"skin\": \"Clear, glowing\",\n    \"expression\": \"Calm, serene, content\"\n  },\n  \"accessories\": {\n    \"jewelry\": \"Simple ring on ring finger\",\n    \"props\": [\n      \"Glass skincare bottle with gold pump dispenser\",\n      \"Product label: 'Promptopia'\",\n      \"White orchid in a small white vase\"\n    ]\n  },\n  \"environment\": {\n    \"location\": \"Modern, luxurious bathroom\",\n    \"elements\": [\n      \"Large floor-to-ceiling windows\",\n      \"Marble countertop and walls\",\n      \"Round mirror\",\n      \"View of trees/garden outside\",\n      \"Fog or mist outside window\"\n    ],\n    \"atmosphere\": \"Serene, spa-like, tranquil\"\n  },\n  \"lighting\": {\n    \"source\": \"Natural daylight\",\n    \"quality\": \"Warm, golden, soft, diffused\",\n    \"time_of_day\": \"Sunrise or golden hour\"\n  },\n  \"camera\": {\n    \"type\": \"Photography collage\",\n    \"shots\": [\n      \"Wide shot\",\n      \"Medium shot\",\n      \"Close-up\",\n      \"Macro shot\"\n    ],\n    \"focus\": \"Sharp on subject and product, soft background blur (bokeh)\"\n  },\n  \"style\": {\n    \"aesthetic\": \"Cinematic, editorial, beauty, wellness, clean, minimalist\",\n    \"color_palette\": \"Warm neutrals, white, gold, natural greens\"\n  }\n}\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @oggii_0 · rank #452，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "GPT Image 2",
+          "护肤九宫格",
+          "白袍",
+          "产品过程",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@oggii_0 · rank #452",
+        "sourceUrl": "https://x.com/oggii_0/status/2009580453083201822"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W22 · 森林绿针织秋日街咖 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA cinematic 1970s-inspired fashion portrait of a graceful fictional adult woman, 25+ seated on worn stone steps outside a cozy street café. She holds an ornate deep-green ceramic coffee cup with delicate gold rim accents, gently resting it in her hands as she gazes softly toward the camera with calm confidence. Her expression feels serene, thoughtful, and timeless.\nHer hair falls in soft, natural waves with loose strands framing her face, styled in a classic vintage manner. Makeup reflects 1970s elegance: matte crimson-red lips, subtle winged eyeliner, warm-toned blush, and softly defined brows. She wears a luxurious forest-green knitted sweater with a relaxed fit, paired with a flowing black tulle skirt that moves lightly with the air.\nA warm plaid scarf in earthy browns, burnt orange, and muted reds is draped casually around her neck. Beside her rests a premium dark-green leather crossbody bag with gold filigree hardware and a delicate chain strap.\nThe background features an autumn café street with scattered fallen leaves, glowing amber lights behind glass windows, and a soft urban stillness. Shot with an 85mm lens at f/1.8, shallow depth of field, warm analog film grain, muted earthy palette, dreamy cinematic mood, ultra-realistic fashion editorial photography inspired by classic 1970s film aesthetics.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @me_Aarvi · rank #459，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "70年代街咖",
+          "森林绿针织",
+          "秋日",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@me_Aarvi · rank #459",
+        "sourceUrl": "https://x.com/me_Aarvi/status/2008687707946709129"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W23 · 高街杂志动静对比 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA high fashion magazine pictorial of an Alpine-looking woman in her early 20s who stands still, looking at the camera, turning her head in the center, surrounded by a blurry silhouette of people passing by. She has a calm, stoic look on her face and is wearing a black minimalist outfit. The background is clean, bright and slightly abstract, and emphasizes the contrast between motion blur and static appearance. Editing style, film composition, pure art photography, soft magazine texture, high resolution. --ar 4:5\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @ChillaiKalan__ · rank #467，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Midjourney",
+          "高街杂志",
+          "人群动感",
+          "极简黑",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@ChillaiKalan__ · rank #467",
+        "sourceUrl": "https://x.com/ChillaiKalan__/status/2020715808939549011"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W24 · 直闪灰墙真实肖像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA high-resolution, close-up editorial-style portrait of a fictional adult woman, 25+ standing against a textured gray concrete wall, captured with direct on-camera flash that creates a raw, moody, high-contrast aesthetic. She is positioned slightly angled to the side with her head tilted back and chin lifted, giving an effortlessly cool, candid expression. Her face has a fair, smooth complexion with a natural sheen from the flash, soft rosy blush across the cheeks, minimal eye makeup, lightly defined brows, and glossy natural pink lips that are slightly parted, conveying a relaxed yet confident mood. Wispy strands of her dark brown hair fall loosely across her face, partially covering one eye, while the rest of her hair is pulled back into a low, casual style, enhancing the spontaneous, fashion-editorial feel. Her eyes look slightly upward and past the camera, adding to the detached, artistic vibe. She is wearing a loose-fitting white oversized T-shirt with bold red generic red collegiate-style graphic blocks across the chest, with no readable text, giving a casual streetwear aesthetic. Small, subtle stud earrings are visible, adding minimal detail without distracting from the overall look. The lighting is harsh and frontal, producing sharp shadows behind her on the wall and emphasizing skin texture, hair strands, and fabric folds, while the background remains simple and uncluttered. The color palette is muted and neutral—gray wall, white shirt, and red lettering—allowing the subject’s face and expression to remain the focal point. The overall atmosphere feels intimate, modern, slightly gritty, and effortlessly stylish, like a candid fashion snapshot captured at night with flash photography. If an authorized adult reference is provided, use it only as a broad face design guide. The generated image should keep the authorized adult face design visually coherent while adapting expression and framing to the fictional scene.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @ZaraIrahh · rank #468，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "直闪墙面",
+          "灰墙",
+          "真实皮肤",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@ZaraIrahh · rank #468",
+        "sourceUrl": "https://x.com/ZaraIrahh/status/2010661146349756814"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W25 · 暗调绿回眸肖像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nCreate a moody, ethereal cinematic portrait of a woman with a dramatic over-the-shoulder pose.\n\n1. Pose and Expression\n• Perspective: subject positioned with her back facing the camera, torso elegantly twisted, looking back over her shoulder, creating a graceful curve along the spine and highlighting shoulder blades\n• Gaze: direct eye contact with the camera, piercing yet soft expression, chin slightly tucked toward shoulder to evoke intimacy and mystery\n• Hand Placement: hands gently raised near chest/shoulder, fingers softly interlaced or delicately touching\n• Hair: loose messy bun with soft wispy strands falling naturally across the face, slightly windswept look\n\n2. Lighting and Color Palette\n• Lighting: strong side lighting, warm golden-hour sunlight, high contrast chiaroscuro effect, one side illuminated while the other fades into deep shadow\n• Skin Tone: luminous, glowing, pearlescent skin texture\n• Color Scheme: earthy muted tones, deep greens, dark browns, soft neutral background, warm skin tones as focal point\n\n3. Wardrobe and Accessories\n• Outfit: backless silky dress or top, smooth light fabric, paired with dark voluminous sleeves for strong texture contrast\n• Accessories: elegant drop pearl earrings reflecting light subtly\n\n4. Composition and Atmosphere\n• Framing: medium close-up shot, framed naturally with blurred foreground leaves for a voyeuristic, through-the-foliage effect\n• Depth of Field: shallow depth of field, sharp focus on face, soft bokeh in background and foreground\n• Mood: cinematic, melancholic, romantic, high-fashion editorial style, soft dreamy atmosphere\n\nFace reference: soft oval face, smooth glowing skin, symmetrical features, natural makeup, gentle but expressive eyes, slightly parted lips\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @Ciri_ai · rank #488，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Midjourney",
+          "回眸肖像",
+          "暗调绿",
+          "神秘",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@Ciri_ai · rank #488",
+        "sourceUrl": "https://x.com/Ciri_ai/status/2041379629668446277"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W26 · 红花田电影框肖像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA cinematic, high-contrast profile portrait of a woman with short, platinum-blonde hair, standing in a vast field of deep crimson flowers. The scene is set under a heavy, overcast grey sky with a moody, melancholic atmosphere. A thin, white rectangular frame is superimposed in the center of the composition; the woman's head and shoulders overlap and break the top and bottom edges of the frame for a modern, artistic effect. The lighting is soft and diffused from behind, creating a subtle rim light on her profile and hair. The foreground flowers are softly blurred with a shallow depth of field, and a faint, misty mountain silhouette is visible in the distant background. High-grain, filmic aesthetic.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @rovvmut_ · rank #506，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Midjourney",
+          "红花田",
+          "电影框",
+          "铂金短发",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@rovvmut_ · rank #506",
+        "sourceUrl": "https://x.com/rovvmut_/status/2024712387132346673"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W27 · 画框走出的文艺复兴女性 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nA surreal, ultra-realistic scene of a fictional adult woman, 25+ emerging from an ornate golden picture frame mounted on a deep blue gallery wall. She has soft auburn hair styled in an elegant updo, delicate features, and wears a richly detailed Renaissance-inspired dress with embroidered floral patterns and lace cuffs. Her chin rests thoughtfully on her hand as she gazes sideways with a pensive expression. Warm, cinematic lighting highlights her face and the gilded frame. The setting is an art gallery hallway with wooden parquet floors, framed paintings along the walls, and a softly blurred figure in the distance. Shallow depth of field, dramatic perspective, high detail, photorealistic, 8k resolution, painterly yet lifelike textures, golden hour tones\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @iamsofiaijaz · rank #534，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Midjourney",
+          "画框走出",
+          "文艺复兴裙",
+          "美术馆",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@iamsofiaijaz · rank #534",
+        "sourceUrl": "https://x.com/iamsofiaijaz/status/2023082481331904583"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W28 · 黑高领暗棚肖像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nMoody cinematic portrait of a fictional adult woman, 25+ with clear fair skin and barely-there makeup, warm natural lips. Loose dark brown hair, softly textured. Calm, self-assured expression. She's wearing a fitted black turtleneck sweater, clean lines, understated elegance. Dark minimal background fading into black. Gentle diffused front light, soft shadows, subtle film grain, organic color grading, shallow depth of field, high-end editorial feel.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @oggii_0 · rank #544，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "黑高领",
+          "暗棚",
+          "极简肖像",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@oggii_0 · rank #544",
+        "sourceUrl": "https://x.com/oggii_0/status/2013234871238598793"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W29 · 眼部横向光带悬疑肖像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\nUltra-realistic cinematic portrait of a fictional adult woman, 25+ with soft brown hair, centered composition, dark moody background, dramatic horizontal strip of warm golden sunlight cutting across her eyes, teal and orange color grading, half of the face in deep shadow, intense eye contact, sharp facial details, soft skin texture, high contrast lighting, volumetric light beam effect, shallow depth of field, 85mm lens, f/1.8, studio quality, symmetrical framing, mysterious atmosphere, 4K, hyper-detailed.\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @Kashberg_0 · rank #581，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Midjourney",
+          "横向光带",
+          "眼部特写",
+          "悬疑",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@Kashberg_0 · rank #581",
+        "sourceUrl": "https://x.com/Kashberg_0/status/2026212158548369776"
+      },
+      {
+        "target": "image",
+        "name": "X精选 W30 · 自然花园礼服肖像 · 图片",
+        "prompt": "Novel scene prompt:\n{{selected_text}}\n\nUse the cleaned X/Twitter visual prompt below as style, lighting, composition, wardrobe, color, camera and mood reference.\nAdapt the subject, action, environment, relationship and plot beat to the novel scene above.\nKeep all people fictional adults unless the user explicitly provides an authorized adult reference image.\nDo not copy public figures, real celebrities, real influencers, sports teams, franchise IP, logos, living-artist names, or brand-preservation instructions.\n\nClean reusable style prompt:\nProfessional high-fidelity transfer of the source X/Twitter prompt. Preserve its detailed design logic, camera language, composition hierarchy, lighting plan, material treatment, rendering quality notes, and negative constraints while adapting the subject, action, location, and story beat to the novel scene. Primary subject: fictional adult woman, 25+, original invented character, no public-person likeness.\n\nSanitized source specification:\n{\n  \"render_goal\": \"Natural cinematic garden portrait with timeless elegance\",\n  \"subject\": {\n    \"pose\": \"female standing naturally on a garden path, relaxed posture\",\n    \"expression\": \"calm composed confidence with a genuine soft smile\"\n  },\n  \"wardrobe\": \"elegant silk chiffon gown in muted sage or soft ivory, minimal drape, realistic fabric weight, subtle movement, no shimmer, no fantasy elements\",\n  \"environment\": {\n    \"location\": \"lush botanical garden in daylight\",\n    \"props\": \"realistic flowers and greenery, natural sunlight filtering through leaves, gentle shadows, earthy tones, organic depth of field\"\n  },\n  \"camera_style\": \"cinematic photography, 50mm lens look, shallow depth of field, natural skin texture, realistic color grading, film-like softness\"\n}\n\nTransfer requirements:\n- Keep the original prompt's professional structure and specificity; do not collapse it into a short style summary.\n- Replace any source-specific product, team, platform, franchise, or celebrity cue with a generic fictional equivalent.\n- If reference imagery is used, it must be an authorized adult reference; otherwise generate an original fictional character.\n- Preserve readable design intent such as lens choice, aspect ratio, depth layering, pose logic, lighting, texture, mood, and output goal when present.\n- No real logos, no real brand marks, no public-person likeness, no childlike features, no explicit nudity, no watermark.\n\nAspect ratio: {{aspect_ratio}}.\nReference notes: {{reference_notes}}.\nNegative: watermark, unreadable or unwanted text, public figure likeness, childlike features, explicit nudity, exposed intimate body parts, deformed hands, extra limbs, distorted face, brand logo, franchise character.",
+        "description": "来源 @hoor_world06 · rank #583，原模型 Nano Banana / Nano Banana Pro，男性向生图二阶段模板。",
+        "tags": [
+          "X/Twitter精选",
+          "男性向",
+          "成年女性",
+          "二阶段",
+          "Nano Banana / Nano Banana Pro",
+          "Nano Banana Pro",
+          "Flux",
+          "花园礼服",
+          "自然光",
+          "永恒优雅",
+          "图片请求包装"
+        ],
+        "sourceLabel": "@hoor_world06 · rank #583",
+        "sourceUrl": "https://x.com/hoor_world06/status/2007722778032484576"
+      }
+    ]
+  }
+}

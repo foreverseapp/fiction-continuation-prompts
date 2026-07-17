@@ -1,0 +1,32 @@
+{
+  "manifest": {
+    "type": "prompt_template",
+    "title": "视频风格 · 动漫番剧感",
+    "summary": "2D 番剧观感视频包装：干净线稿 + 赛璐璐上色 + 高光点眼，缓推单运镜，一个动作或情绪拍；带防 3D 化 / 防写实漂移负面词，人设全程 on-model。",
+    "language": "zh",
+    "tags": [
+      "视频",
+      "动漫",
+      "番剧",
+      "2D",
+      "官方"
+    ],
+    "nsfwLevel": 0,
+    "declarations": {
+      "origin": "original",
+      "imageSource": "none",
+      "modelHint": "Vidu / 可灵 Kling / Veo——防 3D 化/写实漂移负面词已内置"
+    }
+  },
+  "payload": {
+    "target": "video",
+    "name": "视频风格 · 动漫番剧感",
+    "description": "2D 番剧观感：赛璐璐 + 缓推单运镜 + 防写实漂移。",
+    "tags": [
+      "视频",
+      "动漫",
+      "番剧"
+    ],
+    "prompt": "{{selected_text}}\n\nCamera: one gentle push-in toward the subject; no other movement.\nStyle: 2D anime episode look — clean line art, cel shading, expressive eyes with highlight dots, wind-blown hair strands; speed lines or soft bokeh background accents where fitting.\nAction: one clear subject action or emotional beat completed within {{duration_seconds}} seconds.\nAspect ratio: {{aspect_ratio}}.\nLighting & mood: bright key light with soft bloom, saturated but coherent palette.\nConsistency: character design stays on-model across all frames; no style drift toward realism.\nNegative: 3D render look, photorealistic skin, face drift, extra fingers, flicker, scene cut, unreadable text, watermark, logo."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manifest": {
+    "type": "prompt_template",
+    "title": "视频风格 · 人物特写微演技",
+    "summary": "静止中近景 + 微表情演技的视频包装：一个眼神、一次欲言又止，靠微表情扛情绪；带人脸稳定与防漂移负面词，是成功率最高的人物视频形态。",
+    "language": "zh",
+    "tags": [
+      "视频",
+      "人物特写",
+      "微表情",
+      "低失败率",
+      "官方"
+    ],
+    "nsfwLevel": 0,
+    "declarations": {
+      "origin": "original",
+      "imageSource": "none",
+      "modelHint": "可灵 Kling / Veo / 通义万相 Wan——静止特写是成功率最高的人物视频形态"
+    }
+  },
+  "payload": {
+    "target": "video",
+    "name": "视频风格 · 人物特写微演技",
+    "description": "静止中近景，微表情扛情绪；人脸稳定负面词护栏。",
+    "tags": [
+      "视频",
+      "人物特写",
+      "微表情"
+    ],
+    "prompt": "{{selected_text}}\n\nCamera: static medium close-up at eye level, shallow depth of field; no camera movement.\nPerformance: the character plays one micro-beat — a slow blink, a glance away and back, lips parting as if about to speak, a faint change of expression; micro-expressions carry the emotion, no big gestures.\nDuration: {{duration_seconds}}s. Aspect ratio: {{aspect_ratio}}.\nLighting: soft key light with gentle falloff, background softly blurred, coherent muted palette.\nConsistency: face, hairstyle and outfit stay identical across all frames.\nNegative: flicker, face morphing, warped mouth, extra teeth, dead eyes, jerky motion, scene cut, unreadable text, watermark, logo."
+  }
+}

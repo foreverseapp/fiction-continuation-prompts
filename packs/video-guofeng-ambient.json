@@ -1,0 +1,32 @@
+{
+  "manifest": {
+    "type": "prompt_template",
+    "title": "视频风格 · 古风氛围空镜",
+    "summary": "古风空镜视频包装：慢摇单运镜 + 山水层次构图（前景檐枝 / 中景主体 / 远景雾霭），微动元素只选一两样（雾 / 落花 / 灯笼 / 水纹 / 香烟），水墨低饱和配色。",
+    "language": "zh",
+    "tags": [
+      "视频",
+      "古风",
+      "空镜",
+      "氛围",
+      "官方"
+    ],
+    "nsfwLevel": 0,
+    "declarations": {
+      "origin": "original",
+      "imageSource": "none",
+      "modelHint": "可灵 Kling / 通义万相 Wan / Vidu——空镜微动，国产模型古风语料占优"
+    }
+  },
+  "payload": {
+    "target": "video",
+    "name": "视频风格 · 古风氛围空镜",
+    "description": "慢摇 + 山水层次 + 一两样微动元素；水墨低饱和。",
+    "tags": [
+      "视频",
+      "古风",
+      "空镜"
+    ],
+    "prompt": "{{selected_text}}\n\nCamera: one slow pan across the scene; no zoom, no second movement. Classical Chinese landscape framing with layered depth — a foreground branch or eave, the subject in the middle ground, distant mist.\nSubtle motion only, pick one or two: drifting mist, falling petals or leaves, swaying lanterns, rippling water, incense smoke. Characters absent or nearly still.\nDuration: {{duration_seconds}}s. Aspect ratio: {{aspect_ratio}}.\nLighting & mood: soft diffused light, ink-wash inspired muted palette with a single accent color, serene and restrained.\nConsistency: no new elements enter the frame; nothing transforms.\nNegative: modern objects, flicker, morphing, camera shake, oversaturation, scene cut, unreadable text, watermark, logo."
+  }
+}
