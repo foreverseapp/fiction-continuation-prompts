@@ -67,6 +67,8 @@ Two-stage wrappers: your scene text (or a planner-produced scene prompt) fills `
 | [Male-lead photo styles](prompts/x-visual-m-image/) X 精选男主视觉 | 30 | Same series, male leads |
 | [Camera-friendly video restyles](prompts/x-visual-video/) X 精选视频 | 24 | The subset of the X series that survives video generation, constrained to one camera move |
 
+Per-template source attribution lives in the pack JSON in [`packs/`](packs/): every X-series template records the original poster handle and tweet URL in its `sourceLabel` / `sourceUrl` fields; the otome bundles' source fields are internal curation-gallery indexes, not public URLs.
+
 ## How to use them in any tool
 
 The templates are tool-agnostic. Two worked recipes:
@@ -91,7 +93,7 @@ Inside [Foreverse](https://foreverse.app) these packs are already published on t
 Six principles, all visible in the template text itself:
 
 1. Instruction layer and material layer stay separate. Craft rules sit at the top as numbered lines; material slots (`{{world_settings}}`, `{{user_preference}}`) sit at the bottom, labeled. The model never has to guess which text is a rule and which is reference. The visual bundles keep the same discipline in mirror form — scene text first, fixed style spec after.
-2. Ban lists beat "write vividly". Each pack ends with a short list of the exact stock phrases that mark machine-written Chinese prose (「眼中闪过一丝」 — "a flicker crossed his eyes" — plus A-not-B antithesis and narrator verdicts on how funny or sad a moment is). Positive vibe-words produce new clichés; banning specific strings is checkable.
+2. Ban lists beat "write vividly". Each continuation pack ends with a short list of the exact stock phrases that mark machine-written Chinese prose (「眼中闪过一丝」 — "a flicker crossed his eyes" — plus A-not-B antithesis and narrator verdicts on how funny or sad a moment is). Positive vibe-words produce new clichés; banning specific strings is checkable.
 3. Output is bounded. Word counts, paragraph counts, "don't recap, no meta, no options" appear in every continuation pack, because length creep is where continuation quality collapses first.
 4. Genre physics get written as rules, not adjectives. Suspense = one new fact per pass, and each fact must open a new question. Combat = power has a cost, at least one reversal per beat. Romance = the relationship moves half a step. Each style encodes 3–5 rules like these instead of "write suspensefully".
 5. Video follows the one-move-one-beat formula. One camera movement, exactly one action with a start and end pose, negatives for flicker and anatomy — mirroring what the video-model vendors' own prompt guides converge on.
