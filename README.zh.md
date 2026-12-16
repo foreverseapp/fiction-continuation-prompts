@@ -111,6 +111,12 @@ packs/      23 个原始包 JSON，与社区上架版逐字节一致
 LICENSE     CC BY 4.0
 ```
 
+## 在线浏览与 Foreverse 客户端
+
+- **在线提示词库与模板**：[foreverse.cn/zh/prompts](https://foreverse.cn/zh/prompts) · [免费浏览器工具 `/zh/labs`](https://foreverse.cn/zh/labs)
+- **Foreverse 官方产品主页（Android & iOS）**：[foreverse-app/foreverse](https://github.com/foreverse-app/foreverse) · [官网安卓直装](https://foreverse.cn/download) · [App Store 海外区](https://apps.apple.com/app/id6791037004)
+- **配套开源仓库**：[`character-card-skills`](https://github.com/foreverse-app/character-card-skills) · [`character-card-tools`](https://github.com/foreverse-app/character-card-tools) · [`zh-ai-flavor-rules`](https://github.com/foreverseapp/zh-ai-flavor-rules)
+
 ## 许可证与署名
 
 [CC BY 4.0](LICENSE)，© 2026 [Foreverse](https://foreverse.app)。自由使用、改编、再分发，署名「Foreverse」并附 [foreverse.app](https://foreverse.app) 链接即可。`prompts/` 里的模板文本与上架包逐字一致；文档与 `packs/` JSON 若有出入，以 JSON 为准。
