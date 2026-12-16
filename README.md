@@ -117,6 +117,12 @@ packs/      the 23 original pack JSON files, byte-identical to what shipped
 LICENSE     CC BY 4.0
 ```
 
+## Online Prompt Library & Foreverse App
+
+- **Browse & copy online**: [foreverse.app/prompts](https://foreverse.app/prompts) · [Templates](https://foreverse.app/templates)
+- **Foreverse Official App Hub (Android & iOS)**: [foreverse-app/foreverse](https://github.com/foreverse-app/foreverse) · [App Store](https://apps.apple.com/app/id6791037004) · [Google Play](https://play.google.com/store/apps/details?id=app.foreverse.android)
+- **Companion Open-Source Repos**: [`character-card-skills`](https://github.com/foreverse-app/character-card-skills) · [`character-card-tools`](https://github.com/foreverse-app/character-card-tools) · [`zh-ai-flavor-rules`](https://github.com/foreverseapp/zh-ai-flavor-rules)
+
 ## License & attribution
 
 [CC BY 4.0](LICENSE), © 2026 [Foreverse](https://foreverse.app). Use, adapt, and redistribute freely — credit "Foreverse" with a link to [foreverse.app](https://foreverse.app). Template text in `prompts/` is reproduced verbatim from the published packs; if a doc file and a pack JSON ever disagree, the JSON in `packs/` is the source of truth.
